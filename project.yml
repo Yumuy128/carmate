@@ -1,0 +1,31 @@
+name: CarMate
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+targets:
+  CarMate:
+    type: application
+    platform: iOS
+    sources:
+      - path: CarMate
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.carmate
+        INFOPLIST_FILE: CarMate/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  CarMate:
+    build:
+      targets:
+        CarMate: all
+    run:
+      config: Debug
+    archive:
+      config: Release
